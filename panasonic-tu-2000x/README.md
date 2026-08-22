@@ -4,7 +4,7 @@
 
 Fonts created by _itogi_ who was able to extract the character maps from the Panasonic decoder's ROMs:  
 * https://fontstruct.com/fontstructions/show/2930861/tu-1000x-normal
-*https://fontstruct.com/fontstructions/show/2931069/tu-1000x-bold
+* https://fontstruct.com/fontstructions/show/2931069/tu-1000x-bold
 
 ## roms
 
